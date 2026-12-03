@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus News</title>
+<style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; font-size: 1rem; background: #e9eef3; }
+    header { background: #153b5b; color: #fff; padding: 1.2rem 2rem; display: flex;
+             justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; }
+    header a { color: #cfe3f5; margin-left: 1rem; text-decoration: none; }
+    .layout { display: flex; gap: 1rem; padding: 1rem 2rem; }
+    article, aside { padding: 1.2rem; background: #fff; border-radius: 8px;
+                     box-shadow: 0 2px 6px rgba(0, 0, 0, .1); }
+    article { flex: 3; }
+    aside { flex: 1; }
+    .date { color: #64748b; font-size: .9rem; }
+    @media (max-width: 600px) {
+      .layout { flex-direction: column; padding: 1rem; }
+      header { flex-direction: column; padding: 1rem; }
+    }
+</style>
+</head>
+<body>
+<header>
+<h1>Campus News</h1>
+<nav><a href="#">Home</a><a href="#">Sports</a><a href="#">Events</a></nav>
+</header>
+<div class="layout">
+<article>
+<h2>Science Exhibition</h2>
+<p class="date">Posted this week</p>
+<p>Students presented innovative science projects this week.</p>
+<p>Robotics, renewable energy and software projects were displayed in the main hall.</p>
+</article>
+<aside>
+<h2>Latest Updates</h2>
+<ul><li>Library hours have been updated.</li><li>Sports trials start on Monday.</li></ul>
+</aside>
+</div>
+</body></html>

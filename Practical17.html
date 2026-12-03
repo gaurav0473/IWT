@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Effects</title><style>
+    body { font-family: Arial, sans-serif; padding: 30px; background: #f0fdfa; }
+    .row { display: flex; gap: 24px; flex-wrap: wrap; }
+    .card { width: 240px; padding: 20px; background: #ccfbf1; border-radius: 10px;
+            transition: transform .3s, box-shadow .3s; }
+    .card:hover { transform: translateY(-6px) rotate(-1deg); box-shadow: 0 8px 18px #99a3a3; }
+    button { padding: 10px 16px; border: 0; border-radius: 6px; background: #0f766e; color: #fff;
+             transition: background .3s, transform .3s; }
+    button:hover { background: #16a34a; transform: scale(1.08); }
+    .track { width: 220px; background: #d1d5db; border-radius: 10px; padding: 6px; }
+    .dot { width: 16px; height: 16px; background: #0f766e; border-radius: 50%;
+           animation: move 2s infinite alternate ease-in-out; }
+    .box { width: 50px; height: 50px; background: #8b5cf6; animation: spin 3s linear infinite; }
+    @keyframes move { from { transform: translateX(0); } to { transform: translateX(190px); } }
+    @keyframes spin { to { transform: rotate(360deg); } }</style></head>
+<body><h1>CSS Effects</h1>
+<div class="row">
+<div class="card"><h2>Interactive Card</h2>
+<p>Move your pointer over this card.</p><button>Explore</button></div>
+<div class="card"><h2>Creative Card</h2>
+<p>See transitions and transformations.</p><button>Discover</button></div></div>
+<p>Moving animated dot:</p>
+<div class="track"><div class="dot"></div></div>
+<p>Rotating animated box:</p>
+<div class="box"></div>
+</body></html>

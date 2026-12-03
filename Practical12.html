@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Selectors</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        color: #333;
+        background: #f5f3ff;
+        max-width: 760px;
+        margin: 30px auto;   }
+    h1 { color: #6b21a8; }
+    p { color: #0f766e; } /* element selector (0,0,1) */
+    .highlight { color: #7c3aed; } /* class selector (0,1,0) */
+    #special { color: #dc2626; } /* ID selector (1,0,0) */
+    input[type="text"] {
+        border: 2px solid #0f766e;
+        padding: 6px;
+        border-radius: 6px;
+    } /* attribute selector */
+    .card p { font-weight: bold; } /* combined (descendant) selector */
+    .card {
+        color: #6b21a8;
+        background: #fff;
+        padding: 8px 20px;
+        border: 1px solid #ddd;
+        border-radius: 10px;  }
+    p, label { font-size: 1.05rem; } /* grouping selector */
+ 
+</style></head>
+<body>
+<h1>Student Profile</h1>
+<p>Element selector example.</p>
+<p class="highlight">Class selector example.</p>
+<p class="highlight" id="special">ID selector has higher specificity.</p>
+<div class="card">
+    <p>Combined selector example.</p>
+    <span>This text inherits the purple colour from .card</span>
+</div>
+<p><label>Name: <input type="text" value="Student"></label></p>
+</body>
+</html>

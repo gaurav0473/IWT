@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Fest</title>
+<style>
+body { margin: 0; font-family: Arial, sans-serif; background: #1e293b; color: white; }
+header { text-align: center; padding: 28px 16px; background: linear-gradient(135deg, #0d9488, #2563eb); }
+header h1 { margin: 0 0 6px; }
+.wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+.box { background: #334155; padding: 16px; border-radius: 12px; }
+.box h2 { margin-top: 0; }
+img, video { width: 100%; border-radius: 8px; display: block; }
+audio { width: 100%; }
+@media (max-width: 700px) { .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Annual College Fest</h1>
+<p>Join us for music, games and cultural activities.</p>
+</header>
+<div class="wrap">
+<div class="box">
+<h2>Event Photo</h2>
+<img src="event.jpg" alt="Students at a college event"></div>
+<div class="box">
+<h2>Event Video</h2>
+<video controls poster="poster.jpg">
+<source src="event.mp4" type="video/mp4"></video>
+<h2>Event Audio</h2><audio controls>
+<source src="event.mp3" type="audio/mpeg">
+</audio>
+</div>
+</div>
+</body>
+</html>

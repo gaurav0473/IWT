@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Card</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #ecfdf5; padding: 24px; }
+h1 { text-align: center; color: #065f46; }
+.cards { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+.card { width: 280px; min-height: 220px; margin: 20px auto; padding: 20px; border: 2px solid #0f766e; border-radius: 10px; background: #fff; box-shadow: 0 6px 16px rgba(0,0,0,.12); transition: transform .3s; }
+.card:hover { transform: translateY(-6px); }
+.card h2 { margin-top: 12px; color: #065f46; }
+.tag { display: inline-block; padding: 3px 10px; background: #ccfbf1; color: #115e59; border-radius: 12px; font-size: 13px; }
+.price { font-size: 20px; font-weight: bold; }
+button { padding: 9px 14px; background: #0f766e; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Our Courses</h1>
+<div class="cards">
+ <div class="card">
+  <span class="tag">Popular</span>
+ <h2>Web Design Course</h2>
+ <p>Learn HTML, CSS and responsive layouts.</p>
+  
+ 
+      <p class="price">Beginner Level</p>
+        <button>View Details</button>  </div>
+    <div class="card">
+        <span class="tag">New</span>
+        <h2>Python Basics</h2>
+        <p>Learn variables, loops and functions.</p>
+        <p class="price">Beginner Level</p>
+        <button>View Details</button></div>
+    <div class="card">
+        <span class="tag">Advanced</span>
+        <h2>Data Structures</h2>
+        <p>Learn arrays, stacks and linked lists.</p>
+        <p class="price">Intermediate Level</p>
+        <button>View Details</button>
+    </div></div></body>
+</html>
