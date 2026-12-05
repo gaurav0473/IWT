@@ -1,0 +1,25 @@
+EXPERIMENT NO.23
+
+Aim: To maintain a deployed website by updating content, checking links, validating HTML/CSS, and testing accessibility and responsiveness.
+
+Technologies Used:
+- HTML5
+- CSS3
+- Browser Developer Tools
+- HTML/CSS Validation Tools
+
+Concepts Used:
+- Website content maintenance
+- Link and image path checking
+- HTML and CSS validation
+- Keyboard accessibility
+- Focus indicators
+- Responsive image styling
+- Mobile responsiveness
+- Website maintenance checklist
+
+Description:
+A website maintenance report webpage is developed using HTML and CSS. It displays a checklist of maintenance activities, including checking website links and image paths, validating HTML and CSS code, and testing keyboard accessibility and mobile responsiveness. CSS focus indicators and responsive image properties are used to improve accessibility and usability.
+
+Result:
+Successfully created a website maintenance report page and understood the process of maintaining a deployed website through validation, accessibility and responsiveness testing.

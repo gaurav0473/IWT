@@ -1,0 +1,24 @@
+EXPERIMENT NO.06
+
+Aim: To create an HTML5 student registration form with text fields, password, radio buttons, checkboxes, dropdown, text area and buttons.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- HTML Forms
+- Text and Email Input Fields
+- Password Input
+- Radio Buttons
+- Checkboxes
+- Dropdown List using Select and Option
+- Text area
+- Submit and Reset Buttons
+- CSS Styling and Focus Effects
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the creation of a student registration form using HTML5 form elements. It collects student details such as name, email, password, gender, interests, course and address. CSS is used to improve the appearance and layout of the form.
+
+Result: Successfully created a student registration form using HTML5 and CSS3.

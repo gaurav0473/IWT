@@ -1,0 +1,29 @@
+EXPERIMENT NO.17
+
+Aim: To apply CSS transforms, transitions and keyframe animations to webpage elements.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- CSS Transforms
+- `translate() Function
+- `rotate() Function
+- `scale() Function
+- CSS Transitions
+- Hover Effects
+- CSS Keyframe Animations
+- `@keyframes Rule
+- Animation Duration
+- Animation Iteration
+- Animation Direction
+- Linear and Ease-In-Out Timing Functions
+- Flexbox Layout
+- Box Shadow
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the use of CSS transforms, transitions and keyframe animations to create interactive webpage elements. Transform properties are used to move, rotate and resize elements. Transitions provide smooth visual effects on hover, while keyframe animations are used to move a dot and continuously rotate a box.
+
+Result: Successfully applied CSS transforms, transitions and keyframe animations to webpage elements.

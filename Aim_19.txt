@@ -1,0 +1,22 @@
+EXPERIMENT NO.19
+
+Aim: To design a responsive student portal interface using HTML and CSS, including navigation, content cards, buttons and a login form.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- Navigation bar and hyperlinks
+- Flexbox layout
+- Responsive design using media queries
+- CSS cards and buttons
+- HTML forms and input fields
+- Form labels and required attributes
+- Hover effects and CSS styling
+
+Description:
+A responsive student portal interface is created using HTML and CSS. The webpage contains a navigation bar, welcome section, course, notice and result cards, and a student login form. Flexbox and media queries are used to make the layout adaptable to different screen sizes.
+
+Result:
+Successfully designed a responsive student portal interface using HTML and CSS.

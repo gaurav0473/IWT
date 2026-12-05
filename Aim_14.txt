@@ -1,0 +1,28 @@
+EXPERIMENT NO.14
+
+Aim: To create a responsive food menu using Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- CSS Flexbox
+- Display Flex
+- Flex Direction
+- Flex Wrap
+- Justify Content
+- Gap Property
+- Flex Grow and Flex Shrink
+- Flex Basis
+- Maximum Width
+- Responsive Layout
+- CSS Hover Effects
+- CSS Transitions
+- Card Styling
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the creation of a responsive food menu using HTML5 and CSS3. Flexbox properties are used to arrange food items, manage alignment, control spacing and allow items to wrap onto multiple rows. Flexible sizing and maximum width help the menu adjust to different screen sizes.
+
+Result: Successfully created a responsive food menu using CSS Flexbox properties.

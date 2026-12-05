@@ -1,0 +1,26 @@
+EXPERIMENT NO.09
+
+Aim: To design a simple student portal with navigation, content sections, buttons, a form and feedback messages.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- HTML Navigation
+- Anchor Links
+- Content Sections
+- HTML Forms
+- Input Fields
+- Submit Button
+- CSS Variables
+- CSS Grid Layout
+- Hover Effects
+- Sticky Navigation Bar
+- Feedback Form
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the design of a simple student portal using HTML5 and CSS3. The webpage includes a navigation bar, student information, notice board, timetable and feedback form. CSS Grid, variables and hover effects are used to improve the layout and appearance.
+
+Result: Successfully designed a simple student portal with navigation, content sections, buttons and a feedback form.

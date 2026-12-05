@@ -1,0 +1,30 @@
+EXPERIMENT NO.21
+
+Aim: To test a responsive college event webpage across browsers and screen sizes and note ways to improve loading performance.
+
+Technologies Used:
+- HTML5
+- CSS3
+- Browser Developer Tools
+
+Concepts Used:
+- Responsive image gallery
+- CSS Flexbox and flex-wrap
+- Media queries and breakpoints
+- Responsive image sizing
+- Lazy loading using the loading="lazy" attribute
+- Browser compatibility testing
+- Website loading performance
+
+Description:
+A responsive college event webpage is developed with an image gallery displaying highlights of the annual college fest. CSS Flexbox and media queries are used to adjust the gallery layout for different screen sizes. The webpage is tested across browsers and screen sizes. Lazy loading is implemented for images to help improve loading performance.
+
+Performance Improvement Methods:
+- Use compressed and optimized images.
+- Use modern image formats such as WebP.
+- Apply lazy loading to images.
+- Minimize unnecessary CSS and HTML.
+- Test loading performance using browser Developer Tools.
+
+Result:
+Successfully developed a responsive college event webpage and identified techniques for testing browser compatibility and improving loading performance.

@@ -1,0 +1,23 @@
+EXPERIMENT NO.20
+
+Aim: To identify and correct common HTML/CSS errors using browser Developer Tools and validate the corrected code.
+
+Technologies Used:
+- HTML5
+- CSS3
+- Browser Developer Tools
+
+Concepts Used:
+- HTML and CSS error identification
+- CSS syntax correction
+- Browser Developer Tools
+- Inspect Element
+- Console and Styles panel
+- HTML/CSS validation
+- Debugging and troubleshooting
+
+Description:
+A college webpage is created using HTML and external CSS. Browser Developer Tools are used to inspect the webpage, identify styling issues and debug CSS errors. The identified errors are corrected, and the webpage is checked again to verify the corrected layout and styling.
+
+Result:
+Successfully identified and corrected a CSS syntax error and validated the corrected college webpage using browser Developer Tools.

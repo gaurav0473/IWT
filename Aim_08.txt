@@ -1,0 +1,25 @@
+EXPERIMENT NO.08
+
+Aim: To prepare a course webpage using meta tags, favicon, page title, semantic elements and basic SEO practices.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- Meta Charset
+- Viewport Meta Tag
+- Meta Description
+- Meta Keywords
+- Meta Author
+- Page Title
+- Favicon Linking
+- Semantic HTML Elements (Header, Main, Section, Footer)
+- Basic SEO Practices
+- CSS Grid Layout
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the development of a first-year CSE course webpage using HTML5 semantic elements. Meta tags are added to provide information about the webpage, while a favicon and meaningful page title improve its presentation and identification. CSS is used to style the webpage and arrange its content.
+
+Result: Successfully created a course webpage using HTML5 meta tags, favicon, semantic elements and basic SEO practices.

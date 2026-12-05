@@ -1,0 +1,31 @@
+EXPERIMENT NO.24
+
+Aim: To develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization and deployment.
+
+Project Title: Campus Connect – Responsive College Website
+
+Technologies Used:
+- HTML5
+- CSS3
+- Bootstrap 5.3.3
+- GitHub
+- GitHub Pages
+
+Concepts Used:
+- HTML5 semantic elements and webpage structure
+- CSS styling, transitions and hover effects
+- Bootstrap navbar, grid system and utility classes
+- Responsive layouts using Bootstrap columns
+- Bootstrap cards, buttons, badges and forms
+- Smooth scrolling and navigation links
+- HTML form validation
+- Website testing and optimization
+- GitHub repository management and deployment
+
+Description:
+A responsive college website named Campus Connect is developed using HTML5, CSS3 and Bootstrap 5. The website contains a navigation bar, welcome section, course information, latest events, contact form and footer. Bootstrap components and utility classes are used to create a responsive and user-friendly layout. CSS transitions and hover effects enhance the appearance and interaction of webpage elements.
+
+The completed website is tested across different screen sizes and browsers. HTML and CSS are validated, loading performance is reviewed, and the website is deployed using GitHub Pages.
+
+Result:
+Successfully developed a responsive college website integrating HTML5, CSS3 and Bootstrap 5, and learned the process of testing, optimizing and deploying a static website.

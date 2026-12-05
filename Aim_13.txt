@@ -1,0 +1,28 @@
+EXPERIMENT NO.13
+
+Aim: To design a product or service card using margin, padding, border, background, width, height and box-sizing.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- CSS Box Model
+- Margin
+- Padding
+- Border
+- Background Color
+- Width and Height
+- Box-Sizing Property
+- Flexbox Layout
+- Border Radius
+- Box Shadow
+- CSS Hover Effects
+- CSS Transitions
+- Card Design
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the creation of course cards using HTML5 and CSS3. Different CSS Box Model properties, such as margin, padding, border, width, height and box-sizing, are used to control the size and spacing of the cards. Flexbox is used to arrange multiple cards, while hover effects and transitions improve their appearance.
+
+Result: Successfully designed product/service cards using CSS Box Model properties and Flexbox.

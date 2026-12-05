@@ -1,0 +1,21 @@
+EXPERIMENT NO. 18
+
+Aim: To develop a webpage layout using the Bootstrap grid system and utility classes.
+
+Technologies Used:
+- HTML5
+- Bootstrap 5.3.3
+
+Concepts Used:
+- Bootstrap container, rows and columns
+- Responsive grid classes (col-12, col-md-4, col-md-8, col-lg-3)
+- Grid gutters (g-3)
+- Spacing utilities (p-3, p-4, py-4, mb-4, mt-1)
+- Background and text colour utilities
+- Text alignment, borders, rounded corners and shadows
+
+Description:
+A responsive webpage layout is developed using the Bootstrap 5 grid system. Different sections are arranged using rows and columns. Bootstrap utility classes are applied to manage spacing, colours, alignment, borders and visual appearance. The layout adjusts according to different screen sizes.
+
+Result:
+Successfully developed a responsive webpage using the Bootstrap grid system and utility classes.

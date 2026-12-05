@@ -1,0 +1,37 @@
+EXPERIMENT NO.: 03
+
+AIM:
+To build a department webpage using
+semantic HTML5 elements.
+
+TECHNOLOGIES USED:
+HTML5 and CSS3
+
+CONCEPTS USED:
+1. Semantic HTML5 elements.
+2. Header and Footer elements.
+3. Navigation using the Nav element.
+4. Main content using Main element.
+5. Section and Article elements.
+6. Aside element for additional information.
+7. Hyperlinks using Anchor tags.
+8. Internal CSS for webpage styling.
+9. CSS Grid layout.
+
+SOFTWARE USED:
+Notepad++
+
+DESCRIPTION:
+This practical involves developing a
+Computer Science Department webpage
+using semantic HTML5 elements.
+The webpage contains department details,
+navigation links, course information,
+notices and contact information.
+CSS is used to improve the layout,
+colors and overall appearance.
+
+RESULT:
+Successfully created a department
+webpage using semantic HTML5 elements
+and CSS3 styling.

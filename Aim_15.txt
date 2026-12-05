@@ -1,0 +1,27 @@
+EXPERIMENT NO.15
+
+Aim: To create a responsive webpage using viewport settings, relative units, breakpoints and media queries.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- Viewport Meta Tag
+- Responsive Web Design
+- Relative Units (rem)
+- CSS Flexbox
+- Media Queries
+- Breakpoints
+- Mobile-Friendly Layout
+- Flex Direction
+- Flexible Layout Sizing
+- CSS Box-Sizing Property
+- CSS Padding and Margin
+- Responsive Navigation
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the creation of a responsive Campus News webpage using HTML5 and CSS3. The viewport meta tag and relative units are used to support different screen sizes. CSS Flexbox arranges the content, while media queries and breakpoints change the layout for smaller screens such as mobile devices.
+
+Result: Successfully created a responsive webpage using viewport settings, relative units, Flexbox and media queries.

@@ -1,0 +1,37 @@
+EXPERIMENT NO.: 04
+
+AIM:
+To present course information using ordered
+and unordered lists, nested lists, tables,
+hyperlinks and navigation links.
+
+TECHNOLOGIES USED:
+HTML5 and CSS3
+
+CONCEPTS USED:
+1. Ordered and unordered lists.
+2. Nested HTML lists.
+3. HTML tables.
+4. Table rows, headings and data cells.
+5. Hyperlinks using Anchor tags.
+6. Navigation links using the Nav element.
+7. Internal CSS for webpage styling.
+8. CSS properties for tables and layout.
+
+SOFTWARE USED:
+Notepad++
+
+DESCRIPTION:
+This practical involves creating a webpage
+to display first-year Computer Science
+Engineering course information. It includes
+a list of subjects, a course table containing
+course names, codes and credits, navigation
+links and a university website hyperlink.
+CSS is used to improve the presentation
+and styling of the webpage.
+
+RESULT:
+Successfully created a course information
+webpage using HTML lists, tables,
+hyperlinks and navigation links.

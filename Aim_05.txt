@@ -1,0 +1,36 @@
+EXPERIMENT NO.: 05
+
+AIM:
+To create a college event webpage that
+includes images, audio and video using
+HTML5 media elements.
+
+TECHNOLOGIES USED:
+HTML5 and CSS3
+
+CONCEPTS USED:
+1. Adding images using the img tag.
+2. Embedding videos using the video tag.
+3. Embedding audio using the audio tag.
+4. Using source elements for media files.
+5. Video controls and poster attribute.
+6. Responsive webpage layout using CSS Grid.
+7. CSS media queries.
+8. Internal CSS for webpage styling.
+
+SOFTWARE USED:
+Notepad++
+
+DESCRIPTION:
+This practical involves developing a
+college event webpage that displays
+event photographs, videos and audio.
+HTML5 media elements are used to embed
+multimedia content, while CSS is used
+to improve the webpage design and make
+the layout responsive.
+
+RESULT:
+Successfully created a multimedia-based
+college event webpage using HTML5 and
+CSS3.

@@ -1,0 +1,27 @@
+EXPERIMENT NO.12
+
+Aim: To demonstrate element, class, ID, attribute and combined selectors, specificity and inheritance.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- Element Selector
+- Class Selector
+- ID Selector
+- Attribute Selector
+- Combined (Descendant) Selector
+- Grouping Selector
+- CSS Specificity
+- CSS Inheritance
+- CSS Colors
+- Font Styling
+- Background and Border Properties
+- Padding and Margin
+
+Software Used: Notepad++
+
+Description: This practical demonstrates different types of CSS selectors used to target and style HTML elements. It explains how element, class, ID, attribute, combined and grouping selectors work. CSS specificity is demonstrated through different selector priorities, while inheritance shows how child elements can receive styling properties from their parent elements.
+
+Result: Successfully demonstrated different CSS selectors, specificity and inheritance using HTML5 and CSS3.

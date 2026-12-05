@@ -1,0 +1,24 @@
+EXPERIMENT NO.07
+
+Aim: To enhance a student registration form using HTML5 validation attributes.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- HTML5 Form Validation
+- Required Attribute
+- Minlength and Maxlength Attributes
+- Pattern Attribute
+- Min and Max Attributes
+- Email Input Validation
+- CSS `:valid` Pseudo-class
+- CSS `:invalid` Pseudo-class
+- Form Submission
+
+Software Used: Notepad++
+
+Description: This practical demonstrates how to enhance a student registration form using HTML5 validation attributes. It validates fields such as name, email, roll number, age and password. CSS is used to visually indicate valid and invalid input fields.
+
+Result: Successfully created a student registration form with HTML5 validation attributes and CSS styling.

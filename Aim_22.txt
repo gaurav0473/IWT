@@ -1,0 +1,23 @@
+EXPERIMENT NO.22
+
+**Aim:** To deploy a tested static website using a GitHub repository and GitHub Pages.
+
+Technologies Used:
+- HTML5
+- CSS3
+- GitHub
+- GitHub Pages
+
+Concepts Used:
+- Static website development
+- GitHub repository management
+- Uploading website files to GitHub
+- GitHub Pages deployment
+- Website publishing and hosting
+- Testing a deployed website
+
+Description:
+A simple static CSE website is developed using HTML and CSS. The website is uploaded to a GitHub repository and published using GitHub Pages. After deployment, the generated website URL is opened in a browser to verify that the website is accessible and working correctly.
+
+Result:
+Successfully created a static website and learned the process of deploying and hosting it using GitHub Pages.

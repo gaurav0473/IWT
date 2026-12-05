@@ -1,0 +1,32 @@
+EXPERIMENT NO.: 02
+
+AIM:
+To create a simple personal profile page
+using HTML5 structure, headings,
+paragraphs, text formatting, comments
+and hyperlinks.
+
+TECHNOLOGIES USED:
+HTML5 and CSS3
+
+CONCEPTS USED:
+1. Basic HTML5 document structure.
+2. Headings and paragraphs.
+3. Text formatting using <strong> and <em>.
+4. HTML comments.
+5. Hyperlinks using the anchor tag.
+6. Internal CSS for webpage styling.
+
+SOFTWARE USED:
+Notepad++
+
+DESCRIPTION:
+This practical involves creating a personal
+student profile webpage containing basic
+information, educational details, hobbies
+and a university hyperlink. CSS is used
+to improve the appearance of the webpage.
+
+RESULT:
+Successfully created a styled personal
+profile webpage using HTML5 and CSS3.

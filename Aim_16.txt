@@ -1,0 +1,29 @@
+EXPERIMENT NO. 16
+
+Aim: To use CSS pseudo-classes and pseudo-elements, including ::before and ::after, for interactive and decorative effects.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- CSS Pseudo-Classes
+- CSS Pseudo-Elements
+- `:hover
+- `:active
+- `:focus
+- `:first-child
+- `:nth-child()
+- `:last-child
+- `::before
+- `::after
+- `::first-letter
+- CSS Content Property
+- Interactive Hover Effects
+- Decorative Styling
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the use of CSS pseudo-classes and pseudo-elements to enhance webpage appearance and interactivity. Pseudo-classes are used to style elements based on their state or position, while pseudo-elements add decorative content and style specific parts of elements. Hover, focus and active effects are also applied to links and buttons.
+
+Result: Successfully implemented CSS pseudo-classes and pseudo-elements to create interactive and decorative webpage effects.

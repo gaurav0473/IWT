@@ -1,0 +1,25 @@
+EXPERIMENT NO.10
+
+Aim: To improve a student webpage with semantic HTML, meaningful labels, alternative text and keyboard-friendly controls.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- Semantic HTML Elements
+- Accessible Navigation
+- ARIA Labels
+- Skip Navigation Link
+- Alternative Text (`alt` Attribute)
+- Meaningful Form Labels
+- Keyboard Accessibility
+- Focus Pseudo-class (`:focus`)
+- HTML Forms
+- Input Validation
+
+Software Used: Notepad++
+
+Description: This practical demonstrates how to improve the accessibility of a student webpage using HTML5 and CSS3. Semantic elements are used to organize webpage content, alternative text is added to images, and meaningful labels are provided for form controls. Keyboard-friendly navigation and visible focus indicators help users navigate the webpage more easily.
+
+Result: Successfully created an accessible student webpage using semantic HTML, alternative text, meaningful labels and keyboard-friendly controls.

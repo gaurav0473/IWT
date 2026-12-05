@@ -1,0 +1,29 @@
+EXPERIMENT NO.11
+
+Aim: To style a webpage using inline, internal and external CSS and demonstrate selectors, colors, units and typography.
+
+Technologies Used:
+- HTML5
+- CSS3
+
+Concepts Used:
+- Inline CSS
+- Internal CSS
+- External CSS
+- Element Selectors
+- Class Selectors
+- CSS Colors
+- CSS Units (px, rem, %)
+- Font Family and Typography
+- Padding and Margin
+- CSS Background and Borders
+- Border Radius
+- Box Shadow
+- Hover Effects
+- Button Styling
+
+Software Used: Notepad++
+
+Description: This practical demonstrates the use of inline, internal and external CSS to style an HTML webpage. Different CSS selectors are used to apply colors, fonts, spacing and other styling properties. CSS units such as pixels, rem and percentages are also demonstrated to control the layout and typography.
+
+Result: Successfully styled a webpage using inline, internal and external CSS with different selectors, colors, units and typography.
