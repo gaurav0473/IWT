@@ -1,0 +1,39 @@
+                                                        EXPERIMENT NO. 1
+Aim: To understand client–server communication and observe HTTP requests and responses using browser Developer Tools.
+Program:
+Client–Server Architecture is a network model in which a client sends a request to a server, and the server processes the request and sends a response back to the client.
+•	Client: The device or application that requests information, such as a web browser.
+•	Server: A computer or system that stores, processes, and provides information to the client.
+•	HTTP: Hypertext Transfer Protocol is used for communication between a web browser and web server
+For example, when we open a website, the browser sends an HTTP request to the server. The server processes the request and returns a response containing the requested webpage or data.
+ HTTP Request
+An HTTP request is a message sent by a client to a server to request information or perform an operation.
+Common HTTP methods are:
+•	GET: Retrieves information from the server.
+•	POST: Sends data to the server.
+•	PUT: Updates or replaces data.
+•	DELETE: Requests deletion of data.
+ HTTP Response
+An HTTP response is the message sent by the server back to the client after processing a request. 
+It contains:
+•	Status Code: Indicates the result of the request.
+•	Response Headers: Provide additional information about the response.
+•	Response Body: Contains the requested webpage or data, when applicable.
+Common status codes include:
+•	200 OK: The request was successful.
+•	404 Not Found: The requested resource was not found.
+•	500 Internal Server Error: An error occurred on the server.
+ Procedure
+1.	Open Visual Studio Code and create an HTML file.
+2.	Write the HTML and JavaScript program to send an HTTP GET request to a test API.
+3.	Open the webpage in Google Chrome.
+4.	Press F12 to open Developer Tools.
+5.	Select the Network tab.
+6.	Click the button on the webpage to send an HTTP request.
+7.	Observe the request in the Network tab.
+8.	Click the request to view its Headers and Response.
+9.	Note the request method, URL, status code, and response data.
+ Observation
+After clicking the button, the browser sends an HTTP GET request to the server. The server returns a response containing data in JSON format.
+The Network tab displays the following information:
+•	Request Method: GET
